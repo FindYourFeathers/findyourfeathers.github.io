@@ -20,7 +20,7 @@
 
 1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A small website at [findyourfeathers.github.io](https://findyourfeathers.github.io/). Today it shows one quiet page that says a place is being kept. Nothing about anyone is written on it.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Heather. Christopher W ([@drasticstatic](https://github.com/drasticstatic)), a friend, set it up as a gift. Nothing here speaks for Heather yet, and Heather decides what stays.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, and it has not happened yet. This page is the guide for the day someone wants one.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, whenever Heather likes. This page is the guide for the day someone wants one.
 
 A website should sound like the person it speaks for, so this one waits. Everything below is how the place works and who holds the keys. None of it needs doing.
 

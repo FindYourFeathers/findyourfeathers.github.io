@@ -91,7 +91,7 @@ export const site: Site = {
   /* Who the site speaks for, and the organisation that holds it. */
   name: "Heather",
   organisation: "FindYourFeathers",
-  language: "en-GB",
+  language: "en-US",
 
   /* One line under the name. Empty until its owner writes it. */
   tagline: "",
