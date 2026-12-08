@@ -113,12 +113,12 @@ export const site: Site = {
 
   /* The colour family. The whole site is drawn from these six values. */
   tone: {
-    primary: "#4f8a63",
-    deep: "#1f3b2c",
-    mid: "#3f6e51",
-    tint: "#e6f2ea",
-    onDark: "#8fc9a2",
-    onDarkSoft: "#c4e3cd",
+    primary: "#8c6aa0",
+    deep: "#4b3657",
+    mid: "#6d517d",
+    tint: "#f4edf7",
+    onDark: "#cfb0e0",
+    onDarkSoft: "#e7d5f0",
   },
 
   /* false = search engines are told not to list the site. Change to true when it should be found. */

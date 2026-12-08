@@ -1,15 +1,15 @@
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="findyourfeathers.github.io: an arch of thirteen stones in sage lights from both sides inward until its keystone is reached.">
+<img src="assets/banner.svg" width="100%" alt="findyourfeathers.github.io: an arch of thirteen stones in plum lights from both sides inward until its keystone is reached.">
 
 # findyourfeathers.github.io
 
 *A place being kept on the web. It asks for nothing, and the first step is a conversation.*
 
-[![Site](https://img.shields.io/badge/Site-findyourfeathers.github.io-4f8a63?style=flat-square)](https://findyourfeathers.github.io/)
-![Status](https://img.shields.io/badge/Status-a_place_being_kept-1f3b2c?style=flat-square)
-![Set up](https://img.shields.io/badge/Set_up-2026--11--23-3f6e51?style=flat-square)
+[![Site](https://img.shields.io/badge/Site-findyourfeathers.github.io-8c6aa0?style=flat-square)](https://findyourfeathers.github.io/)
+![Status](https://img.shields.io/badge/Status-a_place_being_kept-4b3657?style=flat-square)
+![Set up](https://img.shields.io/badge/Set_up-2026--11--23-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Heather-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `findyourfeathers.github.io` · public · `main` is the working branch
