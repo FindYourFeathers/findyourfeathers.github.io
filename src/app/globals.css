@@ -440,3 +440,31 @@ html:has(dialog.lightbox[open]) {
     }
   }
 }
+
+/*
+ * The cookie in the corner (public/cookie/, from my-template patterns/the-cookie), drawn from the same tone as
+ * the page with a fine line, and its card in the page's own ground, ink and type.
+ */
+:root {
+  --cookie-dough: var(--surface);
+  --cookie-edge: var(--accent);
+  --cookie-chip: var(--accent-ink);
+  --cookie-line: 1.25;
+  --cookie-plate: color-mix(in oklab, var(--ground) 80%, transparent);
+  --cookie-bg: var(--ground);
+  --cookie-ink: var(--ink);
+  --cookie-muted: var(--ink-soft);
+  --cookie-rule: var(--rule);
+  --cookie-accent: var(--accent-shade);
+  --cookie-on-accent: var(--tone-tint);
+  --cookie-focus: var(--accent);
+  --cookie-font: var(--font-sans);
+  --cookie-radius: 4px;
+  --cookie-backdrop: color-mix(in oklab, var(--night) 55%, transparent);
+}
+
+.cookie-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+}
