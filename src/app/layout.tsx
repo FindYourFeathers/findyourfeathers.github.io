@@ -1,9 +1,14 @@
 import type { CSSProperties, ReactNode } from "react";
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Hanken_Grotesk, Newsreader } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { site } from "@/data/site";
+import { remembers } from "@/data/remembers";
+/* The cookie in the corner: cookie.css is copied unchanged from my-template patterns/the-cookie; its colours are
+   set at the end of globals.css. */
+import "./cookie.css";
 import "./globals.css";
 
 /* Both typefaces are downloaded once, when the site is built, and then served
@@ -57,6 +62,10 @@ const tone = {
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang={site.language} className={`${display.variable} ${text.variable} antialiased`} style={tone}>
+      <head>
+        {/* The cookie in the corner: what this site keeps on a device (nothing), from src/data/remembers.ts. */}
+        <script dangerouslySetInnerHTML={{ __html: `window.REMEMBERS=${JSON.stringify(remembers)};` }} />
+      </head>
       <body className="relative flex min-h-svh flex-col bg-ground text-ink">
         <a
           href="#main"
@@ -74,6 +83,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           {children}
         </main>
         <SiteFooter />
+        <Script src="/cookie/cookie.js" strategy="afterInteractive" />
       </body>
     </html>
   );
