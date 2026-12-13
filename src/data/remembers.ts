@@ -16,7 +16,7 @@ export const remembers = {
   /*
    * Other pages served at this same address share its storage, so what they keep is listed too. The reading room
    * keeps nothing. The record of changes (/changelog-astro-public/) wears the welcome kit, which keeps one item
-   * once a visitor chooses a light there (read from that repository's astro/public/arrival/org.js, 12 Dec 2026).
+   * once a visitor chooses a light there (read from that repository's astro/public/arrival/org.js, 12 Dec 2026; the visits and the answer added 13 Dec 2026, with the kit 1.7 there).
    */
   beside: [
     {
@@ -29,8 +29,20 @@ export const remembers = {
           text: "The light, the motion and the size of the words, once you choose them there.",
           shown: false,
         },
+        {
+          key: "findyourfeathers-astrolog:visits",
+          name: "The last visit there",
+          text: "When those pages were last opened on this device, so they can show what is new since.",
+          shown: false,
+        },
+        {
+          key: "findyourfeathers-astrolog:remember",
+          name: "The answer given there",
+          text: "Kept only if you ask those pages not to remember: the one word “no”.",
+          shown: true,
+        },
       ],
-      caveat: "This site keeps nothing itself, so there is no button here. The record of changes has its own controls for its look.",
+      caveat: "This site keeps nothing itself, so there is no button here. The record of changes has a cookie of its own, with its own button, and its own controls for its look.",
     },
   ],
 
