@@ -27,19 +27,25 @@ const text = Hanken_Grotesk({
   display: "swap",
 });
 
-/* The tab icon is the bookmark, drawn from the same colours as the page and
-   written into the page itself, so it is not a file to fetch. */
-const mark =
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">` +
-  `<rect width="32" height="32" rx="6" fill="${site.tone.tint}"/>` +
-  `<path d="M11 0h10v25l-5-4-5 4z" fill="${site.tone.primary}"/></svg>`;
+/* The tab icon is the placeholder feather, light or dark by the device: one SVG holding both, and a 32 px
+   pair for browsers that take a picture. A phone's home screen shows the feather on plum, with its gold
+   shaft (Heather's answer of 14 December 2026: plum). All are this site's own files, in public/. The bookmark
+   tab icon that came before (a ribbon in the tone's tint and primary, written into the page) is retired. */
 
 export const metadata: Metadata = {
   title: site.ready ? { default: site.name, template: `%s | ${site.name}` } : site.organisation,
   description: site.ready ? site.tagline || site.name : site.holding.title,
   /* Search engines: the switch is `indexable` in src/data/site.ts. */
   robots: site.indexable ? { index: true, follow: true } : { index: false, follow: false },
-  icons: { icon: [{ url: `data:image/svg+xml,${encodeURIComponent(mark)}`, type: "image/svg+xml" }] },
+  icons: {
+    icon: [
+      { url: "/marks/feather-light-or-dark.svg", type: "image/svg+xml" },
+      { url: "/marks/feather-light-32.png", sizes: "32x32", type: "image/png", media: "(prefers-color-scheme: light)" },
+      { url: "/marks/feather-dark-32.png", sizes: "32x32", type: "image/png", media: "(prefers-color-scheme: dark)" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
+  manifest: "/manifest.webmanifest",
   referrer: "no-referrer",
 };
 
