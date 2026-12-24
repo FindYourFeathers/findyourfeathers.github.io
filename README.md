@@ -18,7 +18,7 @@
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A small website at [findyourfeathers.github.io](https://findyourfeathers.github.io/). Today it shows one quiet page that says a place is being kept. Nothing about anyone is written on it.
+1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A small website at [findyourfeathers.github.io](https://findyourfeathers.github.io/). Today it shows one quiet page that says a place is being kept, and one more, [`/give/`](https://findyourfeathers.github.io/give/), that leads to Heather's own site for a booking and keeps a place for giving. Nothing about anyone is written on it.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Heather. Christopher W ([@drasticstatic](https://github.com/drasticstatic)), a friend, set it up as a gift. Nothing here speaks for Heather yet, and Heather decides what stays.
 3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, whenever Heather likes. This page is the guide for the day someone wants one.
 
@@ -31,6 +31,7 @@ Every word and every setting lives in one folder, [`src/data`](./src/data). Noth
 | To change | Open this file |
 | --- | --- |
 | The name, the line under it, the about paragraphs, what is offered, the contact links, the colours, the footer, the small words on buttons | [`src/data/site.ts`](./src/data/site.ts) |
+| Booking and giving: the page `/give/` and the window in the foot of every page | [`src/data/give.ts`](./src/data/give.ts) |
 | The list of work | [`src/data/work.ts`](./src/data/work.ts) |
 | The list of pictures (the files themselves go in [`public/gallery/`](./public/gallery)) | [`src/data/gallery.ts`](./src/data/gallery.ts) |
 
@@ -38,9 +39,9 @@ Three settings in [`site.ts`](./src/data/site.ts) decide what the world sees:
 
 | Switch | Today | What it does |
 | --- | --- | --- |
-| `ready` | `false` | While it is `false`, every address shows the one holding page. Change it to `true` and the real sections appear. |
+| `ready` | `false` | While it is `false`, every address but `/give/` shows the one holding page. Change it to `true` and the real sections appear. |
 | `indexable` | `false` | While it is `false`, search engines are told not to list the site. Change it to `true` when it should be found. |
-| `supportAddress` and `supportNetwork` | empty | The support panel appears only when both are filled in: the owner's own address, and the network it is on, so nobody sends to the wrong one. While either is empty, the panel is not on the site at all. With both, it shows the address, the network and a button that copies the address. |
+| `supportAddress` and `supportNetwork` | empty | The support panel appears (on the front page, the contact page, `/give/` and its window) only when both are filled in: the owner's own address, and the network it is on, so nobody sends to the wrong one. While either is empty, the panel is not on the site at all. With both, it shows the address, the network and a button that copies the address. |
 
 A section with nothing in it does not appear, so the site can be filled a little at a time.
 
@@ -117,6 +118,7 @@ Three ways, from the lightest to the most final. Each needs only an owner.
 - A visitor's browser asks this site for its files and asks no other site for anything. The fonts are built in when the site is built, the icons are part of the code, and no picture is loaded from elsewhere.
 - The contact page is a list of links.
 - The support panel shows an address and copies it. It does not connect to a wallet, hold anything, take a payment or mint anything.
+- A way to book or to give is listed only if Heather publishes it on a page of Heather's own, with that page and the day it was read. Booking and payment stay on Heather's own site. Until there is a way to simply give, that place is kept and says so.
 
 ## <img src="assets/icons/layers.svg" width="24" height="24" alt=""> How it is built
 
@@ -132,7 +134,7 @@ python3 -I scripts/check-links.py   # every link and file in out/ resolves; noth
 | Path | What it holds |
 | --- | --- |
 | [`src/data/`](./src/data) | Every word and setting |
-| [`src/app/`](./src/app) | The pages: `/`, `/about/`, `/work/`, `/contact/` and the page for a wrong address |
+| [`src/app/`](./src/app) | The pages: `/`, `/about/`, `/work/`, `/contact/`, `/give/` and the page for a wrong address |
 | [`src/components/`](./src/components) | The holding page, the sections, the picture grid and viewer, the support panel |
 | [`src/app/globals.css`](./src/app/globals.css) | The look. Every colour is mixed from the six values in `site.ts`, for light and dark |
 | [`scripts/check-links.py`](./scripts/check-links.py) | The link check, in plain Python |

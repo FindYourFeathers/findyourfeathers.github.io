@@ -15,7 +15,7 @@ This repository is a person's own small website. It is served by GitHub Pages. T
 
 ## Change words only in `src/data`
 
-- Every word and every setting lives in `src/data/`: `site.ts`, `work.ts` and `gallery.ts`. A change to what the site
+- Every word and every setting lives in `src/data/`: `site.ts`, `work.ts`, `gallery.ts` and `give.ts`. A change to what the site
   says is a change to those files and nothing else.
 - Leave the pages, the components, the styles, the workflow and the scripts alone unless you are asked to change them
   by name. If a request seems to need it, say what you would change and why, before you change it.
@@ -29,6 +29,10 @@ This repository is a person's own small website. It is served by GitHub Pages. T
   Fonts are built in when the site is built. Icons come from the `lucide-react` package.
 - No wallet connection, no custody, no checkout and no minting. The support panel shows the owner's own address and
   a button that copies it. That is all it will ever do.
+- **Giving.** `src/data/give.ts` is the one list for the page `/give/` and the window in the foot of every page. A way
+  to book or to give goes on it only if the owner publishes it on a page of the owner's own and a person has read that
+  page: write the page and the day beside it. Never supply, invent or guess an address, a handle, a payment link or a
+  code. A place with nothing in it stays kept, and never reads as an ask. Repeat no price and make no claim.
 - No new package without saying which one, why, and what it loads.
 
 ## Never ask for a secret
