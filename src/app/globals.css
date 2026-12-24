@@ -400,10 +400,125 @@
       line-height: 1.4;
     }
   }
+
+  /*
+   * Booking and giving (src/data/give.ts): one list, drawn the same on its page and in the window in the foot.
+   * A kept place is a dashed outline. The window is the page's own ground, ink and type.
+   */
+  .give-words {
+    max-width: 38rem;
+  }
+
+  .give-lead {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+
+  .give-way {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .give-name {
+    font-size: 1.5rem;
+    line-height: 1.25;
+  }
+
+  .give-go {
+    display: inline-block;
+    padding-block: 0.4rem;
+    font-weight: 600;
+  }
+
+  .give-read,
+  .give-foot {
+    font-size: 0.9375rem;
+    color: var(--ink-soft);
+  }
+
+  .give-kept {
+    padding: 1rem 1.15rem;
+    border: 1.5px dashed var(--accent);
+    border-radius: 4px;
+  }
+
+  .give-foot {
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* The foot leaves room for the cookie, which sits in the corner over it. */
+  .site-foot {
+    display: grid;
+    gap: 0.25rem;
+    padding-left: 3rem;
+  }
+
+  @media (min-width: 72rem) {
+    .site-foot {
+      padding-left: 0;
+    }
+  }
+
+  .give-door {
+    display: inline-block;
+    padding-block: 0.6rem;
+  }
+
+  .give-window {
+    width: min(42rem, calc(100vw - 1.5rem));
+    max-height: min(88svh, 52rem);
+    margin: auto;
+    padding: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: var(--ground);
+    color: var(--ink);
+    font-size: 1.0625rem;
+  }
+
+  .give-window::backdrop {
+    background: color-mix(in oklab, var(--night) 55%, transparent);
+  }
+
+  .give-window-inner {
+    padding: 0 clamp(1.1rem, 4vw, 2rem) 1.75rem;
+  }
+
+  .give-window-head {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-block: 1.1rem 0.8rem;
+    border-bottom: 1px solid var(--rule);
+    background: var(--ground);
+  }
+
+  .give-close {
+    min-height: 2.75rem;
+    padding-inline: 1rem;
+    border: 1px solid var(--accent-ink);
+    border-radius: 4px;
+    color: var(--accent-ink);
+    cursor: pointer;
+  }
 }
 
-/* While the picture viewer is open, the page behind it holds still. */
-html:has(dialog.lightbox[open]) {
+/* While the picture viewer or the give window is open, the page behind it holds still. */
+html:has(dialog.lightbox[open]),
+html:has(dialog.give-window[open]) {
   overflow: hidden;
 }
 

@@ -7,6 +7,7 @@
  *               (ready, indexable, supportAddress)
  *   work.ts     the list of work (empty until someone fills it)
  *   gallery.ts  the list of pictures (empty until someone fills it)
+ *   give.ts     booking and giving: the page /give/ and the window in the foot of every page
  *
  * The about, offer and links lists below each hold an example line that starts
  * with two slashes (//). A line that starts with // is a note and does not show
@@ -124,7 +125,7 @@ export const site: Site = {
   /* false = search engines are told not to list the site. Change to true when it should be found. */
   indexable: false,
 
-  /* false = every address shows the one quiet holding page. Change to true to show the real sections. */
+  /* false = every address but /give/ shows the one quiet holding page. Change to true to show the real sections. */
   ready: false,
 
   /*
@@ -170,7 +171,7 @@ export const site: Site = {
     back: "Go to the front page",
   },
 
-  /* The one line at the foot of every page once the site is ready. (The holding page says it in its own words.) */
+  /* The line at the foot of every page once the site is ready. (The holding page says it in its own words.) */
   footer: "This place was set up as a gift. The person it is for decides what stays.",
 
   /*
