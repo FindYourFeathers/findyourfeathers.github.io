@@ -71,6 +71,8 @@ export interface Site {
   };
   notFound: { title: string; line: string; back: string };
   footer: string;
+  /** The bar that stays at the foot of the window. */
+  bar: { label: string; links: { label: string; href: string }[] };
   ui: {
     skip: string;
     menu: string;
@@ -169,6 +171,15 @@ export const site: Site = {
     title: "This page is not here.",
     line: "The address may have changed, or it may never have been one.",
     back: "Go to the front page",
+  },
+
+  /* The bar that stays at the foot of the window: its name for a screen reader, and its few links. */
+  bar: {
+    label: "Always at hand",
+    links: [
+      { label: "Front page", href: "/" },
+      { label: "Book, or give", href: "/give/" },
+    ],
   },
 
   /* The line at the foot of every page once the site is ready. (The holding page says it in its own words.) */

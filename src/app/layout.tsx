@@ -3,12 +3,15 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Hanken_Grotesk, Newsreader } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
+import FootBar from "@/components/FootBar";
 import SiteFooter from "@/components/SiteFooter";
 import { site } from "@/data/site";
 import { remembers } from "@/data/remembers";
-/* The cookie in the corner: cookie.css is copied unchanged from my-template patterns/the-cookie; its colours are
-   set at the end of globals.css. */
+/* The cookie, up and down, and the bar at the foot: copied unchanged from my-template patterns/the-cookie and
+   patterns/up-and-down. Their colours are set at the end of globals.css. */
 import "./cookie.css";
+import "../styles/nav.css";
+import "../styles/bar.css";
 import "./globals.css";
 
 /* Both typefaces are downloaded once, when the site is built, and then served
@@ -89,6 +92,8 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           {children}
         </main>
         <SiteFooter />
+        <FootBar />
+        <Script src="/nav/nav.js" strategy="afterInteractive" data-into=".foot-bar" data-line=".foot-bar" />
         <Script src="/cookie/cookie.js" strategy="afterInteractive" />
       </body>
     </html>
